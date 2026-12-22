@@ -8,8 +8,9 @@ on:
         options: [smoke, full]
         default: smoke
         required: true
-  schedule:
-    - cron: '23 14 * * 4'
+  # Weekly example disabled after the manual run to conserve minutes.
+  # schedule:
+  #   - cron: '23 14 * * 4'
 permissions:
   contents: read
 jobs:
