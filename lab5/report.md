@@ -1,6 +1,8 @@
 # Лабораторна робота №5
 ## Автоматизація запуску тестів за допомогою GitHub Actions
 
+[![Lab 5 Python application](https://github.com/ookhrin2023-cmd/Testing/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/ookhrin2023-cmd/Testing/actions/workflows/python-app.yml)
+
 **Виконав** Охрін Олег, група КН-42
 
 ### Мета роботи
